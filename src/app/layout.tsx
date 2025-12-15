@@ -99,9 +99,10 @@ export const metadata: Metadata = {
       "Supporting education through typing games. Play TypeQuest, Treasure Hunt, and Unscramble to improve your typing skills while learning.",
     type: "website",
     siteName: "Type Quest",
+    url: "https://typequest.dev",
     images: [
       {
-        url: "/favicon.ico",
+        url: "https://typequest.dev/og-image.png",
         width: 512,
         height: 512,
         alt: "Type Quest Logo",
@@ -109,11 +110,11 @@ export const metadata: Metadata = {
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Type Quest - Supporting Education Through Typing Games",
     description:
       "Supporting education through typing games. Play TypeQuest, Treasure Hunt, and Unscramble to improve your typing skills while learning.",
-    images: ["/favicon.ico"],
+    images: ["https://typequest.dev/og-image.png"],
   },
   robots: {
     index: true,
