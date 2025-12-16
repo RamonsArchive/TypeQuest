@@ -93,6 +93,15 @@ export const metadata: Metadata = {
   ],
   creator: "Ramon Calderon McDargh-Mitchell",
   publisher: "Type Quest Team",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  metadataBase: new URL("https://typequest-legends.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -128,15 +137,14 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  alternates: {
-    canonical: "/",
+  verification: {
+    // Add these when you have them
+    // google: "your-google-verification-code",
+    // yandex: "your-yandex-verification-code",
+    // yahoo: "your-yahoo-verification-code",
   },
-  other: {
-    github: "https://github.com/RamonsArchive",
-    clutchstudio: "https://clutchstudio.dev",
-    digitalrevolution: "https://digitalrevolution.foundation",
-    colorstack: "https://colorstackucsd.org",
-  },
+  category: "Education",
+  classification: "Educational Application",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -145,11 +153,11 @@ export const metadata: Metadata = {
     apple: [{ url: "/favicon.ico", sizes: "180x180" }],
     shortcut: "/favicon.ico",
   },
-  metadataBase: new URL("https://typequest-legends.vercel.app"),
-  verification: {
-    other: {
-      github: "RamonsArchive",
-    },
+  other: {
+    github: "https://github.com/RamonsArchive",
+    clutchstudio: "https://clutchstudio.dev",
+    digitalrevolution: "https://digitalrevolution.foundation",
+    colorstack: "https://colorstackucsd.org",
   },
 };
 
