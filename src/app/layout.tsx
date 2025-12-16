@@ -94,17 +94,18 @@ export const metadata: Metadata = {
   creator: "Ramon Calderon McDargh-Mitchell",
   publisher: "Type Quest Team",
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://typequest-legends.vercel.app",
+    siteName: "Type Quest",
     title: "Type Quest - Supporting Education Through Typing Games",
     description:
       "Supporting education through typing games. Play TypeQuest, Treasure Hunt, and Unscramble to improve your typing skills while learning.",
-    type: "website",
-    siteName: "Type Quest",
-    url: "https://typequest.dev",
     images: [
       {
-        url: "https://typequest.dev/og-image.png",
-        width: 512,
-        height: 512,
+        url: "https://typequest-legends.vercel.app/og-image.png",
+        width: 1200,
+        height: 1200,
         alt: "Type Quest Logo",
       },
     ],
@@ -114,7 +115,7 @@ export const metadata: Metadata = {
     title: "Type Quest - Supporting Education Through Typing Games",
     description:
       "Supporting education through typing games. Play TypeQuest, Treasure Hunt, and Unscramble to improve your typing skills while learning.",
-    images: ["https://typequest.dev/og-image.png"],
+    images: ["https://typequest-legends.vercel.app/og-image.png"],
   },
   robots: {
     index: true,
@@ -144,7 +145,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/favicon.ico", sizes: "180x180" }],
     shortcut: "/favicon.ico",
   },
-  metadataBase: new URL("https://typequest.dev"),
+  metadataBase: new URL("https://typequest-legends.vercel.app"),
   verification: {
     other: {
       github: "RamonsArchive",
@@ -170,7 +171,7 @@ export default function RootLayout({
               name: "Type Quest",
               description:
                 "Supporting education through typing games. Play TypeQuest, Treasure Hunt, and Unscramble to improve your typing skills while learning.",
-              url: "https://typequest.dev",
+              url: "https://typequest-legends.vercel.app",
               applicationCategory: "EducationalApplication",
               creator: {
                 "@type": "Organization",
